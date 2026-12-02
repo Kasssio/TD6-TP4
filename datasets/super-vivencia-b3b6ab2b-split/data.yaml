@@ -1,0 +1,12 @@
+path: /Users/luquiest/Documents/GitHub/TD6-TP4/datasets/super-vivencia-b3b6ab2b-split
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Vocacion
+  1: Desodorante
+  2: Melitas
+  3: Tomate
+  4: Chocolate en rama
+  5: Alfajor
+  6: Luchetti

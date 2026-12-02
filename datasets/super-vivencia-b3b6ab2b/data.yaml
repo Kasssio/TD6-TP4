@@ -1,0 +1,20 @@
+task: detect
+name: super vivencia
+description: Overhead photos of packaged Argentine snacks and pantry foods on a map backdrop, labeled for object detection of branded grocery products and packaging.
+bytes: 255140763
+url: https://platform.ultralytics.com/lucas-estrada/datasets/super-vivencia
+version: latest
+created_at: "2026-11-16T21:41:21.752Z"
+updated_at: "2026-12-02T12:49:52.188Z"
+names:
+  0: Vocacion
+  1: Desodorante
+  2: Melitas
+  3: Tomate
+  4: Chocolate en rama
+  5: Alfajor
+  6: Luchetti
+train: images/train
+val: images/val
+hash: b3b6ab2b
+complete: true
